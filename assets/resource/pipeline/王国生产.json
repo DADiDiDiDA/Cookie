@@ -1,0 +1,291 @@
+{
+    "$__mpe_config_王国生产": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1796098912953,
+            "isModifiedExternally": false,
+            "isDeleted": false,
+            "filePath": "D:\\Automate\\Git-Maawork\\Cookie\\assets\\resource\\pipeline\\王国生产.json",
+            "savedViewport": {
+                "x": 388,
+                "y": 326,
+                "zoom": 0.44
+            },
+            "filename": "王国生产",
+            "version": "v2.1.1"
+        }
+    },
+    "尝试选择一次填满": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    672,
+                    589,
+                    601,
+                    54
+                ],
+                "expected": [
+                    "次填满"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "是否位于一次填满界面",
+            "[JumpBack]尝试选择一次填满_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 420,
+                "y": -178
+            }
+        }
+    },
+    "尝试进入王国生产总览": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    84,
+                    647,
+                    1047,
+                    67
+                ],
+                "expected": [
+                    "王国生产总览"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "尝试选择一次填满",
+            "[JumpBack]尝试进入王国生产总览_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 100,
+                "y": -178
+            }
+        }
+    },
+    "开始进入饼干活动": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    14,
+                    138,
+                    89,
+                    460
+                ],
+                "expected": [
+                    "饼干活动"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "尝试进入王国生产总览",
+            "[JumpBack]开始进入饼干活动_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -220,
+                "y": -178
+            }
+        }
+    },
+    "王国生产开始": {
+        "next": [
+            "开始进入饼干活动"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -540,
+                "y": -146
+            }
+        }
+    },
+    "$__mpe_external_返回主界面开始_王国生产": {
+        "$__mpe_code": {
+            "position": {
+                "x": 1601,
+                "y": -105
+            }
+        }
+    },
+    "是否位于一次填满界面": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    547,
+                    105,
+                    208,
+                    57
+                ],
+                "expected": [
+                    "次填满"
+                ]
+            }
+        },
+        "next": [
+            "确认一次填满"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 740,
+                "y": -178
+            }
+        }
+    },
+    "确认一次填满": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    686,
+                    540,
+                    140,
+                    65
+                ],
+                "expected": [
+                    "次填满"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "[JumpBack]确认一次填满_第二次",
+            "返回主界面开始"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1060,
+                "y": -178
+            }
+        }
+    },
+    "开始进入饼干活动_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    14,
+                    138,
+                    89,
+                    460
+                ],
+                "expected": [
+                    "饼干活动"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 132,
+                "y": -425
+            }
+        }
+    },
+    "尝试进入王国生产总览_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    84,
+                    647,
+                    1047,
+                    67
+                ],
+                "expected": [
+                    "王国生产总览"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 375,
+                "y": 78
+            }
+        }
+    },
+    "尝试选择一次填满_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    672,
+                    589,
+                    601,
+                    54
+                ],
+                "expected": [
+                    "次填满"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 727,
+                "y": -401
+            }
+        }
+    },
+    "确认一次填满_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    686,
+                    540,
+                    140,
+                    65
+                ],
+                "expected": [
+                    "次填满"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 1373,
+                "y": -9
+            }
+        }
+    }
+}

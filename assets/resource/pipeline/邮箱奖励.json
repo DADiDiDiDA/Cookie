@@ -1,0 +1,179 @@
+{
+    "$__mpe_config_邮箱奖励": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1796099496944,
+            "isModifiedExternally": false,
+            "isDeleted": false,
+            "filePath": "D:\\Automate\\Git-Maawork\\Cookie\\assets\\resource\\pipeline\\邮箱奖励.json",
+            "savedViewport": {
+                "x": -2127,
+                "y": 350,
+                "zoom": 0.75
+            },
+            "filename": "邮箱奖励",
+            "version": "v2.1.1"
+        }
+    },
+    "$__mpe_external_返回主界面开始_邮箱奖励": {
+        "$__mpe_code": {
+            "position": {
+                "x": 4328,
+                "y": 61
+            }
+        }
+    },
+    "全部领取邮箱奖励-邮箱": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    927,
+                    558,
+                    320,
+                    160
+                ],
+                "expected": [
+                    "全部领取"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1500,
+        "next": [
+            "[JumpBack]全部领取邮箱奖励-邮箱_第二次",
+            "返回主界面开始"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3793,
+                "y": 10
+            }
+        }
+    },
+    "全部领取邮箱奖励-邮箱_第二次": {
+        "max_hit": 3,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    927,
+                    558,
+                    320,
+                    160
+                ],
+                "expected": [
+                    "全部领取"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 4090,
+                "y": -283
+            }
+        }
+    },
+    "是否位于邮箱界面-邮箱": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    483,
+                    0,
+                    320,
+                    160
+                ],
+                "expected": [
+                    "邮箱"
+                ]
+            }
+        },
+        "next": [
+            "全部领取邮箱奖励-邮箱"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3372,
+                "y": 30
+            }
+        }
+    },
+    "进入邮箱界面-邮箱": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    996,
+                    5,
+                    281,
+                    81
+                ],
+                "template": [
+                    "邮箱图标.png"
+                ],
+                "green_mask": true
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "是否位于邮箱界面-邮箱",
+            "[JumpBack]进入邮箱界面-邮箱_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2941,
+                "y": 40
+            }
+        }
+    },
+    "进入邮箱界面-邮箱_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    996,
+                    5,
+                    281,
+                    81
+                ],
+                "template": [
+                    "邮箱图标.png"
+                ],
+                "green_mask": true
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 3264,
+                "y": -304
+            }
+        }
+    },
+    "邮箱奖励开始": {
+        "next": [
+            "进入邮箱界面-邮箱"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2573,
+                "y": 106
+            }
+        }
+    }
+}

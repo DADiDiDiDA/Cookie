@@ -1,39 +1,13 @@
 {
-    // 本文件主要定义了通用 UI 的行为和显示内容
-    // 可参考文档和示例添加更多您需要的功能
-    // 文档：https://maafw.xyz/docs/3.3-ProjectInterfaceV2
-    // 示例：https://github.com/MaaXYZ/MaaFramework/blob/main/sample/interface.json
     "interface_version": 2,
-    "name": "MaaXXX",
-    "description": "这是一个使用 MaaFramework 创建的新项目。",
-    "contact": "QQ群: 123456789",
-    "license": "MIT",
-    "welcome": "首次使用！欢迎使用 MAA!",
-    // 填写项目地址和版本号可实现自动更新功能
-    "github": "https://github.com/MaaXYZ/MaaPracticeBoilerplate",
-    "version": "1.0.0",
-    // Mirror酱为第三方分发服务，新项目默认关闭
-    // 若有需要请联系 Mirror酱 开通，直接自行开启是无法使用的
-    // "mirrorchyan_rid": "MaaXXX",
-    // "mirrorchyan_multiplatform": true,
+    "name": "Cookie",
+    "description": "",
+    "version": "0.0.1",
     "controller": [
         {
             "name": "安卓端",
             "type": "Adb",
-            "display_short_side": 720 // 默认缩放分辨率的短边长度
-        },
-        {
-            "name": "桌面端",
-            "type": "Win32",
-            "win32": {
-                "class_regex": ".*",
-                "window_regex": "Visual Studio",
-                // 截图及控制方式，请根据项目实际情况修改
-                // 文档: https://maafw.xyz/docs/2.4-ControlMethods
-                "screencap": "PrintWindow", // 截图方式
-                "mouse": "PostMessageWithCursorPos", // 鼠标控制方式
-                "keyboard": "PostMessageWithCursorPos" // 键盘控制方式
-            }
+            "display_short_side": 720
         }
     ],
     "resource": [
@@ -42,64 +16,132 @@
             "path": [
                 "./resource"
             ]
-        },
-        {
-            "name": "B 服",
-            "path": [
-                "./resource"
-                // "./resource_bilibili"
-            ]
         }
     ],
-    // 可选的 agent 示例
-    // "agent": {
-    //     "child_exec": "python",
-    //     "child_args": [
-    //         "./agent/main.py"
-    //     ]
-    // },
     "task": [
         {
-            "name": "普通任务",
-            "entry": "MyTask1"
-        },
-        {
-            "name": "选项任务",
-            "entry": "MyTask2",
+            "name": "启动游戏",
+            "entry": "启动游戏开始",
+            "description": "启动或唤醒游戏，并处理各类弹窗进入游戏主界面。",
+            "default_check": true,
             "option": [
-                "任务选项1"
+                "启动游戏选项"
             ]
         },
         {
-            "name": "参数任务",
-            "entry": "MyTask3",
-            "option": [
-                "任务选项1"
-            ],
-            "pipeline_override": {}
+            "name": "王国竞技场",
+            "entry": "王国竞技场开始",
+            "description": "自动进入大事记-王国竞技场进行挑战并领取奖励。",
+            "default_check": true
         },
         {
-            "name": "自定义识别与动作示例",
-            "entry": "FindSmallestNumber"
+            "name": "王国生产",
+            "entry": "王国生产开始",
+            "description": "进入饼干活动及王国生产总览，使用一次填满功能。",
+            "default_check": true
+        },
+        {
+            "name": "熊熊果冻列车",
+            "entry": "熊熊果冻列车开始",
+            "description": "处理果冻列车的全部交货及收获奖励。",
+            "default_check": true
+        },
+        {
+            "name": "熊熊果冻热气球",
+            "entry": "熊熊果冻热气球开始",
+            "description": "进行果冻热气球的探险派遣并自动选择角色。",
+            "default_check": true
+        },
+        {
+            "name": "许愿树",
+            "entry": "许愿树开始",
+            "description": "自动交付许愿树所需道具，并领取进度宝箱奖励。",
+            "default_check": true
+        },
+        {
+            "name": "悬赏令",
+            "entry": "悬赏令开始",
+            "description": "自动寻找并扫荡指定类型的悬赏令。",
+            "default_check": true,
+            "option": [
+                "悬赏令类型"
+            ]
+        },
+        {
+            "name": "邮箱奖励",
+            "entry": "邮箱奖励开始",
+            "description": "进入邮箱一键领取所有未领取的奖励。",
+            "default_check": true
+        },
+        {
+            "name": "王国通行证",
+            "entry": "王国通行证开始",
+            "description": "领取赛季通行证中的任务奖励及等级奖励。",
+            "default_check": true
         }
     ],
     "option": {
-        "任务选项1": {
+        "启动游戏选项": {
             "type": "select",
             "cases": [
                 {
-                    "name": "文本1",
+                    "name": "需要启动游戏",
                     "pipeline_override": {
-                        "OcrTask": {
-                            "text": "文本1"
+                        "启动游戏开始": {
+                            "next": ["需要启动游戏"]
                         }
                     }
                 },
                 {
-                    "name": "文本2",
+                    "name": "不需要启动游戏",
                     "pipeline_override": {
-                        "OcrTask": {
-                            "text": "文本2"
+                        "启动游戏开始": {
+                            "next": ["不需要启动游戏"]
+                        }
+                    }
+                }
+            ]
+        },
+        "悬赏令类型": {
+            "type": "select",
+            "cases": [
+                {
+                    "name": "技能粉末",
+                    "pipeline_override": {
+                        "选择进入什么类型悬赏令-悬赏令": {
+                            "next": ["可获得技能粉末-悬赏令", "[JumpBack]滑动悬赏令界面-悬赏令"]
+                        }
+                    }
+                },
+                {
+                    "name": "砂糖结晶",
+                    "pipeline_override": {
+                        "选择进入什么类型悬赏令-悬赏令": {
+                            "next": ["可获得砂糖结晶-悬赏令", "[JumpBack]滑动悬赏令界面-悬赏令"]
+                        }
+                    }
+                },
+                {
+                    "name": "经验星星糖",
+                    "pipeline_override": {
+                        "选择进入什么类型悬赏令-悬赏令": {
+                            "next": ["可获得经验星星糖-悬赏令", "[JumpBack]滑动悬赏令界面-悬赏令"]
+                        }
+                    }
+                },
+                {
+                    "name": "钱币",
+                    "pipeline_override": {
+                        "选择进入什么类型悬赏令-悬赏令": {
+                            "next": ["可获得钱币-悬赏令", "[JumpBack]滑动悬赏令界面-悬赏令"]
+                        }
+                    }
+                },
+                {
+                    "name": "混沌的蛋糕碎块",
+                    "pipeline_override": {
+                        "选择进入什么类型悬赏令-悬赏令": {
+                            "next": ["可获得混沌的蛋糕碎块-悬赏令", "[JumpBack]滑动悬赏令界面-悬赏令"]
                         }
                     }
                 }

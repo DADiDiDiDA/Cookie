@@ -1,0 +1,418 @@
+{
+    "$__mpe_config_熊熊果冻热气球": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1796124944383,
+            "isModifiedExternally": false,
+            "isDeleted": false,
+            "filePath": "D:\\Automate\\Git-Maawork\\Cookie\\assets\\resource\\pipeline\\熊熊果冻热气球.json",
+            "savedViewport": {
+                "x": 327,
+                "y": 344,
+                "zoom": 0.47
+            },
+            "filename": "熊熊果冻热气球",
+            "version": "v2.1.1"
+        }
+    },
+    "$__mpe_external_返回主界面开始_熊熊果冻热气球": {
+        "$__mpe_code": {
+            "position": {
+                "x": 2251,
+                "y": 141
+            }
+        }
+    },
+    "尝试进入活动界面-热气球": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    4,
+                    598,
+                    419,
+                    114
+                ],
+                "template": [
+                    "王国活动图标.png"
+                ],
+                "green_mask": true
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "是否位于王国活动界面-热气球",
+            "[JumpBack]尝试进入活动界面-热气球_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -610,
+                "y": -87
+            }
+        }
+    },
+    "尝试进入活动界面-热气球_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    4,
+                    598,
+                    419,
+                    114
+                ],
+                "template": [
+                    "王国活动图标.png"
+                ],
+                "green_mask": true
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": -296,
+                "y": -340
+            }
+        }
+    },
+    "尝试进入热气球图标-热气球": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    274,
+                    222,
+                    766,
+                    360
+                ],
+                "template": [
+                    "热气球图标.png"
+                ],
+                "green_mask": true
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "[JumpBack]尝试进入热气球图标-热气球_第二次",
+            "探险完成-热气球",
+            "是否位于热气球界面-热气球",
+            "热气球正在执行-热气球"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 81,
+                "y": -17
+            }
+        }
+    },
+    "尝试进入热气球图标-热气球_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    274,
+                    222,
+                    766,
+                    360
+                ],
+                "template": [
+                    "热气球图标.png"
+                ],
+                "green_mask": true
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 446,
+                "y": -590
+            }
+        }
+    },
+    "探险完成-热气球": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    478,
+                    0,
+                    320,
+                    160
+                ],
+                "expected": [
+                    "探险完成",
+                    "探险大成功"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "自动选择出发角色-热气球",
+            "[JumpBack]探险完成-热气球_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 560,
+                "y": -203
+            }
+        }
+    },
+    "探险完成-热气球_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    478,
+                    0,
+                    320,
+                    160
+                ],
+                "expected": [
+                    "探险完成",
+                    "探险大成功"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 878,
+                "y": -369
+            }
+        }
+    },
+    "是否位于热气球界面-热气球": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    3,
+                    0,
+                    346,
+                    65
+                ],
+                "expected": [
+                    "热气球"
+                ]
+            }
+        },
+        "next": [
+            "自动选择出发角色-热气球"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 521,
+                "y": 104
+            }
+        }
+    },
+    "是否位于王国活动界面-热气球": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    540,
+                    130,
+                    206,
+                    65
+                ],
+                "expected": [
+                    "王国活动"
+                ]
+            }
+        },
+        "next": [
+            "尝试进入热气球图标-热气球"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -272,
+                "y": -16
+            }
+        }
+    },
+    "热气球探险开始-热气球": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    881,
+                    614,
+                    328,
+                    92
+                ],
+                "expected": [
+                    "探险开始"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "热气球活动结束-热气球",
+            "[JumpBack]热气球探险开始-热气球_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1400,
+                "y": -41
+            }
+        }
+    },
+    "热气球探险开始-热气球_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    881,
+                    614,
+                    328,
+                    92
+                ],
+                "expected": [
+                    "探险开始"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 1689,
+                "y": -191
+            }
+        }
+    },
+    "热气球正在执行-热气球": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    513,
+                    611,
+                    244,
+                    84
+                ],
+                "expected": [
+                    "取消热气球"
+                ]
+            }
+        },
+        "next": [
+            "热气球活动结束-热气球"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 555,
+                "y": 545
+            }
+        }
+    },
+    "热气球活动结束-热气球": {
+        "next": [
+            "返回主界面开始"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1869,
+                "y": 71
+            }
+        }
+    },
+    "熊熊果冻热气球开始": {
+        "next": [
+            "尝试进入活动界面-热气球"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -953,
+                "y": -31
+            }
+        }
+    },
+    "自动选择出发角色-热气球": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    329,
+                    560,
+                    320,
+                    160
+                ],
+                "expected": [
+                    "自动选择"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "[JumpBack]自动选择出发角色-热气球_第二次",
+            "热气球探险开始-热气球"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 900,
+                "y": 0
+            }
+        }
+    },
+    "自动选择出发角色-热气球_第二次": {
+        "max_hit": 1,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    329,
+                    560,
+                    320,
+                    160
+                ],
+                "expected": [
+                    "自动选择"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 2,
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 1224,
+                "y": -359
+            }
+        }
+    }
+}

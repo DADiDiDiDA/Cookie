@@ -1,0 +1,270 @@
+{
+    "$__mpe_config_王国通行证": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "savedViewport": {
+                "x": 610,
+                "y": 333,
+                "zoom": 0.38
+            },
+            "filename": "王国通行证",
+            "version": "v2.1.1"
+        }
+    },
+    "是否位于赛季通行证界面-王国通行证": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    11,
+                    8,
+                    249,
+                    73
+                ],
+                "expected": [
+                    "赛季"
+                ]
+            }
+        },
+        "next": [
+            "[JumpBack]判断是否有待领取任务-王国通行证",
+            "[JumpBack]领取所有等级奖励-王国通行证",
+            "王国通行证任务结束-王国通行证"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7,
+                "y": -92
+            }
+        }
+    },
+    "判断是否有待领取任务-王国通行证": {
+        "recognition": {
+            "type": "ColorMatch",
+            "param": {
+                "roi": [
+                    522,
+                    636,
+                    339,
+                    43
+                ],
+                "lower": [
+                    [
+                        255,
+                        0,
+                        0
+                    ]
+                ],
+                "upper": [
+                    [
+                        255,
+                        7,
+                        7
+                    ]
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    -21,
+                    12,
+                    0,
+                    0
+                ]
+            }
+        },
+        "post_delay": 2000,
+        "next": [
+            "全部领取待领取任务-王国通行证"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 505,
+                "y": -426
+            }
+        }
+    },
+    "领取所有等级奖励-王国通行证": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1103,
+                    191,
+                    149,
+                    68
+                ],
+                "expected": [
+                    "领取所有"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "确认领取所有等级奖励-王国通行证",
+            "领取所有等级奖励结束-王国通行证"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 493,
+                "y": -58
+            }
+        }
+    },
+    "王国通行证任务结束-王国通行证": {
+        "next": [
+            "返回主界面开始"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 441,
+                "y": 323
+            }
+        }
+    },
+    "确认领取所有等级奖励-王国通行证": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    564,
+                    598,
+                    151,
+                    49
+                ],
+                "expected": [
+                    "点击画面继续"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "领取所有等级奖励结束-王国通行证"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 924,
+                "y": -110
+            }
+        }
+    },
+    "$__mpe_external_返回主界面开始_王国通行证": {
+        "$__mpe_code": {
+            "position": {
+                "x": 788,
+                "y": 374
+            }
+        }
+    },
+    "尝试进入王国通行证-王国通行证_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1159,
+                    130,
+                    106,
+                    429
+                ],
+                "expected": [
+                    "王国通行证"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": -28,
+                "y": -393
+            }
+        }
+    },
+    "领取所有等级奖励结束-王国通行证": {
+        "$__mpe_code": {
+            "position": {
+                "x": 1297,
+                "y": 52
+            }
+        }
+    },
+    "尝试进入王国通行证-王国通行证": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1159,
+                    130,
+                    106,
+                    429
+                ],
+                "expected": [
+                    "王国通行证"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "是否位于赛季通行证界面-王国通行证",
+            "[JumpBack]尝试进入王国通行证-王国通行证_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -435,
+                "y": -151
+            }
+        }
+    },
+    "全部领取待领取任务-王国通行证": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    960,
+                    560,
+                    320,
+                    160
+                ],
+                "expected": [
+                    "全部领取"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 987,
+                "y": -359
+            }
+        }
+    },
+    "王国通行证开始": {
+        "next": [
+            "尝试进入王国通行证-王国通行证"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -787,
+                "y": -103
+            }
+        }
+    }
+}

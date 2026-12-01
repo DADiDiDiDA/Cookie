@@ -1,0 +1,1138 @@
+{
+    "$__mpe_config_悬赏令": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1796099872919,
+            "isModifiedExternally": false,
+            "isDeleted": false,
+            "filePath": "D:\\Automate\\Git-Maawork\\Cookie\\assets\\resource\\pipeline\\悬赏令.json",
+            "savedViewport": {
+                "x": -1243,
+                "y": 192,
+                "zoom": 0.33
+            },
+            "filename": "悬赏令",
+            "version": "v2.1.1"
+        }
+    },
+    "是否位于时间快转界面-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    385,
+                    174,
+                    320,
+                    160
+                ],
+                "expected": [
+                    "时间快转"
+                ]
+            }
+        },
+        "next": [
+            "时间快转调整为最多-悬赏令"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6550,
+                "y": -12
+            }
+        }
+    },
+    "判断是否位于冒险界面-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    52,
+                    15,
+                    108,
+                    54
+                ],
+                "expected": [
+                    "冒险"
+                ]
+            }
+        },
+        "next": [
+            "尝试进入成长分类-悬赏令"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2028,
+                "y": 258
+            }
+        }
+    },
+    "可获得技能粉末-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    8,
+                    413,
+                    1264,
+                    108
+                ],
+                "expected": [
+                    "技能粉末"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    -49,
+                    146,
+                    23,
+                    37
+                ]
+            }
+        },
+        "post_delay": 2000,
+        "next": [
+            "是否位于悬赏金清单界面-悬赏令",
+            "[JumpBack]可获得技能粉末-悬赏令_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4549,
+                "y": 917
+            }
+        }
+    },
+    "可获得混沌的蛋糕碎块-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    8,
+                    413,
+                    1264,
+                    108
+                ],
+                "expected": [
+                    "混沌的蛋糕碎块"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    -49,
+                    146,
+                    23,
+                    37
+                ]
+            }
+        },
+        "post_delay": 2000,
+        "next": [
+            "是否位于悬赏金清单界面-悬赏令",
+            "[JumpBack]可获得混沌的蛋糕碎块-悬赏令_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4601,
+                "y": 608
+            }
+        }
+    },
+    "可获得砂糖结晶-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    8,
+                    413,
+                    1264,
+                    108
+                ],
+                "expected": [
+                    "砂糖结晶"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    -49,
+                    146,
+                    23,
+                    37
+                ]
+            }
+        },
+        "post_delay": 2000,
+        "next": [
+            "是否位于悬赏金清单界面-悬赏令",
+            "[JumpBack]可获得砂糖结晶-悬赏令_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4661,
+                "y": -359
+            }
+        }
+    },
+    "可获得经验星星糖-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    8,
+                    413,
+                    1264,
+                    108
+                ],
+                "expected": [
+                    "经验星星糖"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    -49,
+                    146,
+                    23,
+                    37
+                ]
+            }
+        },
+        "post_delay": 2000,
+        "next": [
+            "是否位于悬赏金清单界面-悬赏令",
+            "[JumpBack]可获得经验星星糖-悬赏令_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4653,
+                "y": -64
+            }
+        }
+    },
+    "可获得钱币-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    8,
+                    413,
+                    1264,
+                    108
+                ],
+                "expected": [
+                    "钱币"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    -49,
+                    146,
+                    23,
+                    37
+                ]
+            }
+        },
+        "post_delay": 2000,
+        "next": [
+            "是否位于悬赏金清单界面-悬赏令",
+            "[JumpBack]可获得钱币-悬赏令_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4636,
+                "y": 287
+            }
+        }
+    },
+    "寻找处理成功关卡-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    368,
+                    137,
+                    160,
+                    501
+                ],
+                "expected": [
+                    "处理成功"
+                ],
+                "order_by": "Vertical",
+                "index": -1
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "选择处理成功关卡-悬赏令"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6374,
+                "y": 401
+            }
+        }
+    },
+    "尝试进入今日悬赏-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    23,
+                    148,
+                    1229,
+                    124
+                ],
+                "expected": [
+                    "悬赏",
+                    "悬 赏"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "是否位于今日悬赏令界面-悬赏令",
+            "[JumpBack]尝试进入今日悬赏-悬赏令_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2988,
+                "y": 258
+            }
+        }
+    },
+    "尝试进入冒险界面-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    960,
+                    560,
+                    320,
+                    160
+                ],
+                "expected": [
+                    "冒险"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "判断是否位于冒险界面-悬赏令",
+            "[JumpBack]尝试进入冒险界面-悬赏令_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1708,
+                "y": 258
+            }
+        }
+    },
+    "尝试进入成长分类-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    76,
+                    646,
+                    1143,
+                    70
+                ],
+                "expected": [
+                    "成长"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "是否位于成长分类-悬赏令",
+            "[JumpBack]尝试进入成长分类-悬赏令_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2348,
+                "y": 258
+            }
+        }
+    },
+    "确认使用快转-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    536,
+                    503,
+                    205,
+                    78
+                ],
+                "expected": [
+                    "快转"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "[JumpBack]确认使用快转-悬赏令_第二次",
+            "返回主界面开始"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7607,
+                "y": -86
+            }
+        }
+    },
+    "悬赏令开始": {
+        "next": [
+            "尝试进入冒险界面-悬赏令"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1388,
+                "y": 290
+            }
+        }
+    },
+    "是否位于今日悬赏令界面-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    9,
+                    2,
+                    201,
+                    68
+                ],
+                "expected": [
+                    "悬赏",
+                    "悬 赏"
+                ]
+            }
+        },
+        "next": [
+            "判断剩余挑战次数-悬赏令",
+            "滑动到最左端-悬赏令"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3308,
+                "y": 251
+            }
+        }
+    },
+    "是否位于成长分类-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    76,
+                    70,
+                    201,
+                    47
+                ],
+                "expected": [
+                    "成长"
+                ]
+            }
+        },
+        "next": [
+            "尝试进入今日悬赏-悬赏令"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2668,
+                "y": 258
+            }
+        }
+    },
+    "时间快转调整为最多-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    671,
+                    378,
+                    320,
+                    160
+                ],
+                "expected": [
+                    "最多"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "确认使用快转-悬赏令",
+            "[JumpBack]时间快转调整为最多-悬赏令_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7068,
+                "y": 8
+            }
+        }
+    },
+    "滑动到最左端-悬赏令": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    374,
+                    389,
+                    1,
+                    1
+                ],
+                "end": [
+                    [
+                        1157,
+                        368,
+                        1,
+                        1
+                    ]
+                ]
+            }
+        },
+        "post_delay": 2000,
+        "repeat": 5,
+        "repeat_delay": 100,
+        "next": [
+            "选择进入什么类型悬赏令-悬赏令"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3628,
+                "y": 213
+            }
+        }
+    },
+    "尝试进入扫荡界面-悬赏令": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    718,
+                    619,
+                    482,
+                    89
+                ],
+                "template": [
+                    "扫荡图标.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "是否位于时间快转界面-悬赏令",
+            "[JumpBack]尝试进入扫荡界面-悬赏令_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5966,
+                "y": -15
+            }
+        }
+    },
+    "选择处理成功关卡-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    486,
+                    539,
+                    320,
+                    160
+                ],
+                "expected": [
+                    "选择"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "[JumpBack]选择处理成功关卡-悬赏令_第二次",
+            "BOSS等级选择结束-悬赏令"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6806,
+                "y": 440
+            }
+        }
+    },
+    "选择BOSS等级-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    241,
+                    560,
+                    320,
+                    160
+                ],
+                "expected": [
+                    "选择BOSS等级"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "寻找处理成功关卡-悬赏令",
+            "[JumpBack]滑动挑战关卡-悬赏令"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5915,
+                "y": 480
+            }
+        }
+    },
+    "选择进入什么类型悬赏令-悬赏令": {
+        "next": [
+            "可获得技能粉末-悬赏令",
+            "可获得砂糖结晶-悬赏令",
+            "可获得经验星星糖-悬赏令",
+            "可获得钱币-悬赏令",
+            "可获得混沌的蛋糕碎块-悬赏令",
+            "[JumpBack]滑动悬赏令界面-悬赏令"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3948,
+                "y": 251
+            }
+        }
+    },
+    "是否位于悬赏金清单界面-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    820,
+                    397,
+                    249,
+                    65
+                ],
+                "expected": [
+                    "悬赏金清单"
+                ]
+            }
+        },
+        "next": [
+            "判断剩余挑战次数-悬赏令",
+            "尝试进入扫荡界面-悬赏令",
+            "[JumpBack]选择BOSS等级-悬赏令"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5557,
+                "y": 121
+            }
+        }
+    },
+    "滑动悬赏令界面-悬赏令": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    1187,
+                    368,
+                    1,
+                    1
+                ],
+                "end": [
+                    [
+                        271,
+                        386,
+                        1,
+                        1
+                    ]
+                ],
+                "duration": [
+                    2000
+                ]
+            }
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 4458,
+                "y": 1257
+            }
+        }
+    },
+    "判断剩余挑战次数-悬赏令": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    940,
+                    16,
+                    254,
+                    46
+                ],
+                "expected": [
+                    "0/6"
+                ]
+            }
+        },
+        "next": [
+            "返回主界面开始"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3806,
+                "y": -508
+            }
+        }
+    },
+    "滑动挑战关卡-悬赏令": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    615,
+                    246,
+                    1,
+                    1
+                ],
+                "end": [
+                    [
+                        585,
+                        411,
+                        1,
+                        1
+                    ]
+                ],
+                "duration": [
+                    2000
+                ]
+            }
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 6306,
+                "y": 717
+            }
+        }
+    },
+    "BOSS等级选择结束-悬赏令": {
+        "$__mpe_code": {
+            "position": {
+                "x": 7299,
+                "y": 552
+            }
+        }
+    },
+    "选择处理成功关卡-悬赏令_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    486,
+                    539,
+                    320,
+                    160
+                ],
+                "expected": [
+                    "选择"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 7123,
+                "y": 305
+            }
+        }
+    },
+    "$__mpe_external_返回主界面开始_悬赏令": {
+        "$__mpe_code": {
+            "position": {
+                "x": 8091,
+                "y": -151
+            }
+        }
+    },
+    "尝试进入冒险界面-悬赏令_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    960,
+                    560,
+                    320,
+                    160
+                ],
+                "expected": [
+                    "冒险"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 2003,
+                "y": -28
+            }
+        }
+    },
+    "尝试进入成长分类-悬赏令_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    76,
+                    646,
+                    1143,
+                    70
+                ],
+                "expected": [
+                    "成长"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 2686,
+                "y": -3
+            }
+        }
+    },
+    "尝试进入今日悬赏-悬赏令_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    23,
+                    148,
+                    1229,
+                    124
+                ],
+                "expected": [
+                    "悬赏",
+                    "悬 赏"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 3260,
+                "y": 546
+            }
+        }
+    },
+    "可获得砂糖结晶-悬赏令_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    8,
+                    413,
+                    1264,
+                    108
+                ],
+                "expected": [
+                    "砂糖结晶"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    -49,
+                    146,
+                    23,
+                    37
+                ]
+            }
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 4965,
+                "y": -245
+            }
+        }
+    },
+    "可获得经验星星糖-悬赏令_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    8,
+                    413,
+                    1264,
+                    108
+                ],
+                "expected": [
+                    "经验星星糖"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    -49,
+                    146,
+                    23,
+                    37
+                ]
+            }
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 4932,
+                "y": 13
+            }
+        }
+    },
+    "可获得钱币-悬赏令_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    8,
+                    413,
+                    1264,
+                    108
+                ],
+                "expected": [
+                    "钱币"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    -49,
+                    146,
+                    23,
+                    37
+                ]
+            }
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 4932,
+                "y": 333
+            }
+        }
+    },
+    "可获得混沌的蛋糕碎块-悬赏令_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    8,
+                    413,
+                    1264,
+                    108
+                ],
+                "expected": [
+                    "混沌的蛋糕碎块"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    -49,
+                    146,
+                    23,
+                    37
+                ]
+            }
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 4904,
+                "y": 666
+            }
+        }
+    },
+    "可获得技能粉末-悬赏令_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    8,
+                    413,
+                    1264,
+                    108
+                ],
+                "expected": [
+                    "技能粉末"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    -49,
+                    146,
+                    23,
+                    37
+                ]
+            }
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 4847,
+                "y": 970
+            }
+        }
+    },
+    "尝试进入扫荡界面-悬赏令_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    718,
+                    619,
+                    482,
+                    89
+                ],
+                "template": [
+                    "扫荡图标.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 6273,
+                "y": 124
+            }
+        }
+    },
+    "时间快转调整为最多-悬赏令_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    671,
+                    378,
+                    320,
+                    160
+                ],
+                "expected": [
+                    "最多"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 7388,
+                "y": 174
+            }
+        }
+    },
+    "确认使用快转-悬赏令_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    536,
+                    503,
+                    205,
+                    78
+                ],
+                "expected": [
+                    "快转"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 7937,
+                "y": 16
+            }
+        }
+    }
+}

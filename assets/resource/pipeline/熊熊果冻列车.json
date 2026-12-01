@@ -1,0 +1,272 @@
+{
+    "$__mpe_config_熊熊果冻列车": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1796124563608,
+            "isModifiedExternally": false,
+            "isDeleted": false,
+            "filePath": "D:\\Automate\\Git-Maawork\\Cookie\\assets\\resource\\pipeline\\熊熊果冻列车.json",
+            "savedViewport": {
+                "x": 150,
+                "y": 176,
+                "zoom": 0.42
+            },
+            "filename": "熊熊果冻列车",
+            "version": "v2.1.1"
+        }
+    },
+    "$__mpe_external_返回主界面开始_熊熊果冻列车": {
+        "$__mpe_code": {
+            "position": {
+                "x": 1796,
+                "y": 634
+            }
+        }
+    },
+    "可以收获果冻列车了-列车": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    558,
+                    86,
+                    585,
+                    630
+                ],
+                "template": [
+                    "返回的列车图标.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 1466,
+                "y": 191
+            }
+        }
+    },
+    "尝试全部交货-列车": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    401,
+                    88,
+                    758,
+                    630
+                ],
+                "template": [
+                    "全部交货图标.png"
+                ],
+                "threshold": [
+                    0.85
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 1497,
+                "y": -147
+            }
+        }
+    },
+    "尝试进入果冻列车-列车": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    272,
+                    232,
+                    783,
+                    338
+                ],
+                "template": [
+                    "列车图标.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "是否位于果冻列车界面-列车",
+            "[JumpBack]尝试进入果冻列车-列车-第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 322,
+                "y": 42
+            }
+        }
+    },
+    "尝试进入果冻列车-列车-第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    272,
+                    232,
+                    783,
+                    338
+                ],
+                "template": [
+                    "列车图标.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 585,
+                "y": -214
+            }
+        }
+    },
+    "尝试进入活动界面-列车": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    4,
+                    598,
+                    419,
+                    114
+                ],
+                "template": [
+                    "王国活动图标.png"
+                ],
+                "green_mask": true
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "[JumpBack]尝试进入活动界面-列车_第二次",
+            "是否位于王国活动界面-列车"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -404,
+                "y": -31
+            }
+        }
+    },
+    "尝试进入活动界面-列车_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    4,
+                    598,
+                    419,
+                    114
+                ],
+                "template": [
+                    "王国活动图标.png"
+                ],
+                "green_mask": true
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": -85,
+                "y": -285
+            }
+        }
+    },
+    "是否位于果冻列车界面-列车": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    27,
+                    8,
+                    268,
+                    82
+                ],
+                "expected": [
+                    "果冻列车"
+                ]
+            }
+        },
+        "next": [
+            "[JumpBack]尝试全部交货-列车",
+            "[JumpBack]可以收获果冻列车了-列车",
+            "果冻列车任务结束-列车"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 774,
+                "y": 71
+            }
+        }
+    },
+    "是否位于王国活动界面-列车": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    540,
+                    130,
+                    206,
+                    65
+                ],
+                "expected": [
+                    "王国活动"
+                ]
+            }
+        },
+        "next": [
+            "尝试进入果冻列车-列车"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -46,
+                "y": 43
+            }
+        }
+    },
+    "果冻列车任务结束-列车": {
+        "next": [
+            "返回主界面开始"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1450,
+                "y": 608
+            }
+        }
+    },
+    "熊熊果冻列车开始": {
+        "next": [
+            "尝试进入活动界面-列车"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -740,
+                "y": 25
+            }
+        }
+    }
+}
