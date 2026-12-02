@@ -3,13 +3,13 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796124944383,
+            "lastSyncTime": 1796172073562,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\Cookie\\assets\\resource\\pipeline\\熊熊果冻热气球.json",
             "savedViewport": {
-                "x": 327,
-                "y": 344,
+                "x": 317,
+                "y": 345,
                 "zoom": 0.47
             },
             "filename": "熊熊果冻热气球",
@@ -219,12 +219,14 @@
             }
         },
         "next": [
-            "自动选择出发角色-热气球"
+            "自动选择出发角色-热气球",
+            "探险完成-热气球",
+            "热气球正在执行-热气球"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 521,
-                "y": 104
+                "x": 426,
+                "y": 120
             }
         }
     },

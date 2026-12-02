@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796124563608,
+            "lastSyncTime": 1796172890922,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\Cookie\\assets\\resource\\pipeline\\熊熊果冻列车.json",
             "savedViewport": {
-                "x": 150,
-                "y": 176,
-                "zoom": 0.42
+                "x": -160,
+                "y": 272,
+                "zoom": 0.57
             },
             "filename": "熊熊果冻列车",
             "version": "v2.1.1"
@@ -36,13 +36,16 @@
                 ],
                 "template": [
                     "返回的列车图标.png"
+                ],
+                "threshold": [
+                    0.4
                 ]
             }
         },
         "action": {
             "type": "Click"
         },
-        "post_delay": 2000,
+        "post_delay": 8000,
         "$__mpe_code": {
             "position": {
                 "x": 1466,
@@ -157,8 +160,8 @@
         },
         "post_delay": 2000,
         "next": [
-            "[JumpBack]尝试进入活动界面-列车_第二次",
-            "是否位于王国活动界面-列车"
+            "是否位于王国活动界面-列车",
+            "[JumpBack]尝试进入活动界面-列车_第二次"
         ],
         "$__mpe_code": {
             "position": {
@@ -190,8 +193,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": -85,
-                "y": -285
+                "x": -13,
+                "y": -493
             }
         }
     },
