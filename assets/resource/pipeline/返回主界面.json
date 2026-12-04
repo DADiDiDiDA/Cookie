@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796123732133,
+            "lastSyncTime": 1796253178093,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\Cookie\\assets\\resource\\pipeline\\返回主界面.json",
             "savedViewport": {
-                "x": 911,
-                "y": 289,
-                "zoom": 0.73
+                "x": 561,
+                "y": 533,
+                "zoom": 0.44
             },
             "filename": "返回主界面",
             "version": "v2.1.1"
@@ -48,8 +48,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 163,
-                "y": -1095
+                "x": 76,
+                "y": -1390
             }
         }
     },
@@ -74,8 +74,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 585,
-                "y": -1105
+                "x": 623,
+                "y": -1327
             }
         }
     },
@@ -100,8 +100,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 937,
-                "y": -1103
+                "x": 929,
+                "y": -1400
             }
         }
     },
@@ -123,8 +123,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 44,
-                "y": -393
+                "x": 78,
+                "y": -435
             }
         }
     },
@@ -144,8 +144,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 378,
-                "y": -343
+                "x": 452,
+                "y": -395
             }
         }
     },
@@ -166,8 +166,8 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 29,
-                "y": 827
+                "x": 206,
+                "y": 1598
             }
         }
     },
@@ -192,8 +192,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": -57,
-                "y": 1327
+                "x": 223,
+                "y": 1039
             }
         }
     },
@@ -218,8 +218,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 61,
-                "y": -691
+                "x": 126,
+                "y": -759
             }
         }
     },
@@ -243,8 +243,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 67,
-                "y": 318
+                "x": 215,
+                "y": 749
             }
         }
     },
@@ -292,8 +292,33 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 430,
-                "y": 298
+                "x": 580,
+                "y": 725
+            }
+        }
+    },
+    "是否需要下载数据": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    496,
+                    162,
+                    293,
+                    76
+                ],
+                "expected": [
+                    "下载数据"
+                ]
+            }
+        },
+        "next": [
+            "确认下载数据"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 212,
+                "y": 462
             }
         }
     },
@@ -318,8 +343,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 66,
-                "y": -122
+                "x": 108,
+                "y": -156
             }
         }
     },
@@ -345,8 +370,34 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 82,
-                "y": 96
+                "x": 98,
+                "y": 82
+            }
+        }
+    },
+    "确认下载数据": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    696,
+                    474,
+                    97,
+                    62
+                ],
+                "expected": [
+                    "下载"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 611,
+                "y": 462
             }
         }
     },
@@ -371,8 +422,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 57,
-                "y": 594
+                "x": 129,
+                "y": -1030
             }
         }
     },
@@ -393,23 +444,24 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 15,
-                "y": 1075
+                "x": 171,
+                "y": 1808
             }
         }
     },
     "返回主界面开始": {
         "timeout": 120000,
         "next": [
+            "[JumpBack]确认领取奖励弹窗",
             "[JumpBack]右上角叉号",
             "主界面判断第一次",
             "[JumpBack]点击开始",
             "[JumpBack]点击画面继续",
+            "[JumpBack]是否需要下载数据",
             "[JumpBack]右上角菜单是否出现",
-            "[JumpBack]确认领取奖励弹窗",
+            "[JumpBack]前往王国界面",
             "[JumpBack]位于游戏加载界面",
-            "[JumpBack]等待游戏加载",
-            "[JumpBack]前往王国界面"
+            "[JumpBack]等待游戏加载"
         ],
         "$__mpe_code": {
             "position": {
@@ -421,8 +473,8 @@
     "返回主界面结束": {
         "$__mpe_code": {
             "position": {
-                "x": 780,
-                "y": -310
+                "x": 808,
+                "y": -350
             }
         }
     },

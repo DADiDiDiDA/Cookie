@@ -3,17 +3,156 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796119918529,
+            "lastSyncTime": 1796253143727,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\Cookie\\assets\\resource\\pipeline\\许愿树.json",
             "savedViewport": {
-                "x": -682,
-                "y": 171,
-                "zoom": 0.38
+                "x": -809,
+                "y": 351,
+                "zoom": 0.29
             },
             "filename": "许愿树",
             "version": "v2.1.1"
+        }
+    },
+    "$__mpe_external_返回主界面开始_许愿树": {
+        "$__mpe_code": {
+            "position": {
+                "x": 5549,
+                "y": -735
+            }
+        }
+    },
+    "宝箱进度已满足第一次-许愿树": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    25,
+                    552,
+                    181,
+                    56
+                ],
+                "expected": [
+                    "/10",
+                    "/15",
+                    "/20"
+                ]
+            }
+        },
+        "next": [
+            "许愿树任务结束-许愿树"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4735,
+                "y": -921
+            }
+        }
+    },
+    "尝试交付道具-栏位1-许愿树": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    285,
+                    528,
+                    160,
+                    79
+                ],
+                "expected": [
+                    "交付"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 5045,
+                "y": -69
+            }
+        }
+    },
+    "尝试交付道具-栏位2-许愿树": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    547,
+                    536,
+                    103,
+                    59
+                ],
+                "expected": [
+                    "交付"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 5049,
+                "y": 385
+            }
+        }
+    },
+    "尝试交付道具-栏位3-许愿树": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    774,
+                    538,
+                    98,
+                    60
+                ],
+                "expected": [
+                    "交付"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 5034,
+                "y": 704
+            }
+        }
+    },
+    "尝试交付道具-栏位4-许愿树": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1003,
+                    543,
+                    89,
+                    51
+                ],
+                "expected": [
+                    "交付"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 5021,
+                "y": 1029
+            }
         }
     },
     "尝试进入活动界面-许愿树": {
@@ -105,6 +244,116 @@
             }
         }
     },
+    "尝试进入许愿树-许愿树_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    310,
+                    235,
+                    712,
+                    335
+                ],
+                "template": [
+                    "许愿树图标.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 3901,
+                "y": -223
+            }
+        }
+    },
+    "尝试领取宝箱-许愿树": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    12,
+                    403,
+                    220,
+                    216
+                ],
+                "template": [
+                    "每日奖励宝箱图标-进度1.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "next": [
+            "[JumpBack]尝试领取宝箱-许愿树_第二次",
+            "许愿树任务结束-许愿树"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4723,
+                "y": -674
+            }
+        }
+    },
+    "尝试领取宝箱-许愿树_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    12,
+                    403,
+                    220,
+                    216
+                ],
+                "template": [
+                    "每日奖励宝箱图标-进度1.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 5037,
+                "y": -568
+            }
+        }
+    },
+    "展开许愿列表-许愿树": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    266,
+                    140,
+                    882,
+                    81
+                ],
+                "expected": [
+                    "愿望"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 4690,
+                "y": -346
+            }
+        }
+    },
     "是否位于王国活动界面-许愿树": {
         "recognition": {
             "type": "OCR",
@@ -127,6 +376,38 @@
             "position": {
                 "x": 3157,
                 "y": 14
+            }
+        }
+    },
+    "是否位于许愿树界面-许愿树": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    476,
+                    0,
+                    320,
+                    160
+                ],
+                "expected": [
+                    "许愿树"
+                ]
+            }
+        },
+        "next": [
+            "宝箱进度已满足第一次-许愿树",
+            "尝试领取宝箱-许愿树",
+            "[JumpBack]展开许愿列表-许愿树",
+            "[JumpBack]是否满足货物需求-栏位1-许愿树",
+            "[JumpBack]是否满足货物需求-栏位2-许愿树",
+            "[JumpBack]是否满足货物需求-栏位3-许愿树",
+            "[JumpBack]是否满足货物需求-栏位4-许愿树",
+            "许愿树任务结束-许愿树"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4007,
+                "y": 57
             }
         }
     },
@@ -167,74 +448,6 @@
             }
         }
     },
-    "是否位于许愿树界面-许愿树": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    476,
-                    0,
-                    320,
-                    160
-                ],
-                "expected": [
-                    "许愿树"
-                ]
-            }
-        },
-        "next": [
-            "宝箱进度已满足第一次-许愿树",
-            "尝试领取宝箱-许愿树",
-            "[JumpBack]展开许愿列表-许愿树",
-            "[JumpBack]是否满足货物需求-栏位1-许愿树",
-            "[JumpBack]是否满足货物需求-栏位2-许愿树",
-            "[JumpBack]是否满足货物需求-栏位3-许愿树",
-            "[JumpBack]是否满足货物需求-栏位4-许愿树"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 4007,
-                "y": 57
-            }
-        }
-    },
-    "许愿树开始": {
-        "next": [
-            "尝试进入活动界面-许愿树"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 2422,
-                "y": -3
-            }
-        }
-    },
-    "尝试交付道具-栏位1-许愿树": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    285,
-                    528,
-                    160,
-                    79
-                ],
-                "expected": [
-                    "交付"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 5045,
-                "y": -69
-            }
-        }
-    },
     "是否满足货物需求-栏位2-许愿树": {
         "recognition": {
             "type": "ColorMatch",
@@ -269,32 +482,6 @@
             "position": {
                 "x": 4652,
                 "y": 275
-            }
-        }
-    },
-    "尝试交付道具-栏位2-许愿树": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    547,
-                    536,
-                    103,
-                    59
-                ],
-                "expected": [
-                    "交付"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 5049,
-                "y": 385
             }
         }
     },
@@ -335,32 +522,6 @@
             }
         }
     },
-    "尝试交付道具-栏位3-许愿树": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    774,
-                    538,
-                    98,
-                    60
-                ],
-                "expected": [
-                    "交付"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 5034,
-                "y": 704
-            }
-        }
-    },
     "是否满足货物需求-栏位4-许愿树": {
         "recognition": {
             "type": "ColorMatch",
@@ -398,115 +559,6 @@
             }
         }
     },
-    "尝试交付道具-栏位4-许愿树": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    1003,
-                    543,
-                    89,
-                    51
-                ],
-                "expected": [
-                    "交付"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 5021,
-                "y": 1029
-            }
-        }
-    },
-    "展开许愿列表-许愿树": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    266,
-                    140,
-                    882,
-                    81
-                ],
-                "expected": [
-                    "愿望"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 4690,
-                "y": -346
-            }
-        }
-    },
-    "宝箱进度已满足第一次-许愿树": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    25,
-                    552,
-                    181,
-                    56
-                ],
-                "expected": [
-                    "/10",
-                    "/15",
-                    "/20"
-                ]
-            }
-        },
-        "next": [
-            "许愿树任务结束-许愿树"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 4735,
-                "y": -921
-            }
-        }
-    },
-    "尝试领取宝箱-许愿树": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    12,
-                    403,
-                    220,
-                    216
-                ],
-                "template": [
-                    "每日奖励宝箱图标-进度1.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "next": [
-            "[JumpBack]尝试领取宝箱-许愿树_第二次",
-            "许愿树任务结束-许愿树"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 4723,
-                "y": -674
-            }
-        }
-    },
     "许愿树任务结束-许愿树": {
         "next": [
             "返回主界面开始"
@@ -518,65 +570,14 @@
             }
         }
     },
-    "$__mpe_external_返回主界面开始_许愿树": {
+    "许愿树开始": {
+        "next": [
+            "尝试进入活动界面-许愿树"
+        ],
         "$__mpe_code": {
             "position": {
-                "x": 5549,
-                "y": -735
-            }
-        }
-    },
-    "尝试进入许愿树-许愿树_第二次": {
-        "max_hit": 25,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    310,
-                    235,
-                    712,
-                    335
-                ],
-                "template": [
-                    "许愿树图标.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 3901,
-                "y": -223
-            }
-        }
-    },
-    "尝试领取宝箱-许愿树_第二次": {
-        "max_hit": 25,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    12,
-                    403,
-                    220,
-                    216
-                ],
-                "template": [
-                    "每日奖励宝箱图标-进度1.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 5037,
-                "y": -568
+                "x": 2422,
+                "y": -3
             }
         }
     }

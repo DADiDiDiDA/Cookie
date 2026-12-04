@@ -3,17 +3,25 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796119369303,
+            "lastSyncTime": 1796344142706,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\Cookie\\assets\\resource\\pipeline\\王国竞技场.json",
             "savedViewport": {
-                "x": -451,
-                "y": 267,
-                "zoom": 0.38
+                "x": -1689,
+                "y": 307,
+                "zoom": 0.58
             },
             "filename": "王国竞技场",
             "version": "v2.1.1"
+        }
+    },
+    "$__mpe_external_返回主界面开始_王国竞技场": {
+        "$__mpe_code": {
+            "position": {
+                "x": 4143,
+                "y": -298
+            }
         }
     },
     "关卡界面判断-王国竞技场": {
@@ -74,6 +82,33 @@
             }
         }
     },
+    "尝试进入冒险界面-王国竞技场_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    960,
+                    560,
+                    320,
+                    160
+                ],
+                "expected": [
+                    "冒险"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 1627,
+                "y": -285
+            }
+        }
+    },
     "尝试进入分类-大事记-王国竞技场": {
         "recognition": {
             "type": "OCR",
@@ -104,6 +139,33 @@
             }
         }
     },
+    "尝试进入分类-大事记-王国竞技场_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    66,
+                    630,
+                    1147,
+                    82
+                ],
+                "expected": [
+                    "大事记"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 2041,
+                "y": -290
+            }
+        }
+    },
     "尝试进入王国竞技场-王国竞技场": {
         "recognition": {
             "type": "OCR",
@@ -131,6 +193,33 @@
             "position": {
                 "x": 2410,
                 "y": -36
+            }
+        }
+    },
+    "尝试进入王国竞技场-王国竞技场_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    30,
+                    138,
+                    1248,
+                    114
+                ],
+                "expected": [
+                    "王国竞技场"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 2691,
+                "y": -264
             }
         }
     },
@@ -165,6 +254,59 @@
             }
         }
     },
+    "战斗开始-王国竞技场_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    962,
+                    620,
+                    298,
+                    76
+                ],
+                "expected": [
+                    "战斗开始"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 3980,
+                "y": 415
+            }
+        }
+    },
+    "无可用对手-刷新-王国竞技场": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1078,
+                    579,
+                    179,
+                    48
+                ],
+                "expected": [
+                    "免费刷新"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 3228,
+                "y": 440
+            }
+        }
+    },
     "无可用竞技场次数-王国竞技场": {
         "recognition": {
             "type": "OCR",
@@ -176,7 +318,7 @@
                     160
                 ],
                 "expected": [
-                    "0/8"
+                    "^0/"
                 ]
             }
         },
@@ -185,8 +327,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3209,
-                "y": -328
+                "x": 3192,
+                "y": -436
             }
         }
     },
@@ -215,6 +357,34 @@
             }
         }
     },
+    "是否位于王国竞技场-王国竞技场": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    3,
+                    11,
+                    186,
+                    59
+                ],
+                "expected": [
+                    "王国竞技场"
+                ]
+            }
+        },
+        "next": [
+            "无可用竞技场次数-王国竞技场",
+            "[JumpBack]竞技场选手选择-王国竞技场",
+            "[JumpBack]无可用对手-刷新-王国竞技场",
+            "王国竞技场结束-王国竞技场"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2752,
+                "y": -57
+            }
+        }
+    },
     "王国竞技场开始": {
         "next": [
             "尝试进入冒险界面-王国竞技场"
@@ -223,6 +393,17 @@
             "position": {
                 "x": 1006,
                 "y": -44
+            }
+        }
+    },
+    "王国竞技场结束-王国竞技场": {
+        "next": [
+            "返回主界面开始"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3775,
+                "y": -320
             }
         }
     },
@@ -307,6 +488,33 @@
             }
         }
     },
+    "确认竞技场挑战结束-王国竞技场_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1086,
+                    608,
+                    176,
+                    89
+                ],
+                "expected": [
+                    "离开"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 5075,
+                "y": -334
+            }
+        }
+    },
     "确认竞技场挑战结果-王国竞技场": {
         "recognition": {
             "type": "OCR",
@@ -334,6 +542,41 @@
             "position": {
                 "x": 4341,
                 "y": -130
+            }
+        }
+    },
+    "确认竞技场挑战结果-王国竞技场_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    630,
+                    594,
+                    112,
+                    40
+                ],
+                "expected": [
+                    "升阶段位"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 4688,
+                "y": 99
+            }
+        }
+    },
+    "竞技场挑战结束-王国竞技场": {
+        "$__mpe_code": {
+            "position": {
+                "x": 5181,
+                "y": -128
             }
         }
     },
@@ -366,195 +609,6 @@
             }
         }
     },
-    "竞技场挑战结束-王国竞技场": {
-        "$__mpe_code": {
-            "position": {
-                "x": 5181,
-                "y": -128
-            }
-        }
-    },
-    "无可用对手-刷新-王国竞技场": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    1078,
-                    579,
-                    179,
-                    48
-                ],
-                "expected": [
-                    "免费刷新"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 3228,
-                "y": 440
-            }
-        }
-    },
-    "王国竞技场结束-王国竞技场": {
-        "next": [
-            "返回主界面开始"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 3775,
-                "y": -320
-            }
-        }
-    },
-    "$__mpe_external_返回主界面开始_王国竞技场": {
-        "$__mpe_code": {
-            "position": {
-                "x": 4143,
-                "y": -298
-            }
-        }
-    },
-    "是否位于王国竞技场-王国竞技场": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    3,
-                    11,
-                    186,
-                    59
-                ],
-                "expected": [
-                    "王国竞技场"
-                ]
-            }
-        },
-        "next": [
-            "无可用竞技场次数-王国竞技场",
-            "[JumpBack]竞技场选手选择-王国竞技场",
-            "[JumpBack]无可用对手-刷新-王国竞技场",
-            "王国竞技场结束-王国竞技场"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 2752,
-                "y": -57
-            }
-        }
-    },
-    "尝试进入冒险界面-王国竞技场_第二次": {
-        "max_hit": 25,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    960,
-                    560,
-                    320,
-                    160
-                ],
-                "expected": [
-                    "冒险"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 1627,
-                "y": -285
-            }
-        }
-    },
-    "尝试进入分类-大事记-王国竞技场_第二次": {
-        "max_hit": 25,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    66,
-                    630,
-                    1147,
-                    82
-                ],
-                "expected": [
-                    "大事记"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 2041,
-                "y": -290
-            }
-        }
-    },
-    "尝试进入王国竞技场-王国竞技场_第二次": {
-        "max_hit": 25,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    30,
-                    138,
-                    1248,
-                    114
-                ],
-                "expected": [
-                    "王国竞技场"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 2691,
-                "y": -264
-            }
-        }
-    },
-    "战斗开始-王国竞技场_第二次": {
-        "max_hit": 25,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    962,
-                    620,
-                    298,
-                    76
-                ],
-                "expected": [
-                    "战斗开始"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 3980,
-                "y": 415
-            }
-        }
-    },
     "等待挑战结束-王国竞技场": {
         "recognition": {
             "type": "OCR",
@@ -576,60 +630,6 @@
             "position": {
                 "x": 4453,
                 "y": -373
-            }
-        }
-    },
-    "确认竞技场挑战结果-王国竞技场_第二次": {
-        "max_hit": 25,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    630,
-                    594,
-                    112,
-                    40
-                ],
-                "expected": [
-                    "升阶段位"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 4688,
-                "y": 99
-            }
-        }
-    },
-    "确认竞技场挑战结束-王国竞技场_第二次": {
-        "max_hit": 25,
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    1086,
-                    608,
-                    176,
-                    89
-                ],
-                "expected": [
-                    "离开"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 5075,
-                "y": -334
             }
         }
     }
