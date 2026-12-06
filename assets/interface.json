@@ -74,6 +74,12 @@
             "default_check": true
         },
         {
+            "name": "每日免费奖励",
+            "entry": "每日免费奖励开始",
+            "description": "领取每日刷新的扭蛋里的免费奖励",
+            "default_check": true
+        },
+        {
             "name": "王国通行证",
             "entry": "王国通行证开始",
             "description": "领取赛季通行证中的任务奖励及等级奖励。",

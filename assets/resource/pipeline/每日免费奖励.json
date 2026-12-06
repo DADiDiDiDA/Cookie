@@ -1,0 +1,258 @@
+{
+    "$__mpe_config_每日免费奖励": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1796530977208,
+            "isModifiedExternally": false,
+            "isDeleted": false,
+            "filePath": "D:\\Automate\\Git-Maawork\\Cookie\\assets\\resource\\pipeline\\每日免费奖励.json",
+            "savedViewport": {
+                "x": -3520,
+                "y": -241,
+                "zoom": 0.53
+            },
+            "filename": "每日免费奖励",
+            "version": "v2.1.1"
+        }
+    },
+    "$__mpe_external_返回主界面开始_每日免费奖励": {
+        "$__mpe_code": {
+            "position": {
+                "x": 9345,
+                "y": 882
+            }
+        }
+    },
+    "尝试领取每日奖励-免费奖励": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1029,
+                    584,
+                    220,
+                    108
+                ],
+                "template": [
+                    "每日免费奖励图标.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "返回主界面开始"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 8878,
+                "y": 471
+            }
+        }
+    },
+    "开始进入扭蛋界面-免费奖励": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    407,
+                    643,
+                    596,
+                    71
+                ],
+                "expected": [
+                    "扭蛋"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "是否位于扭蛋界面-免费奖励",
+            "[JumpBack]开始进入扭蛋界面-免费奖励_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7404,
+                "y": 1025
+            }
+        }
+    },
+    "是否位于扭蛋界面-免费奖励": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    8,
+                    4,
+                    114,
+                    67
+                ],
+                "template": [
+                    "扭蛋图标.png"
+                ],
+                "green_mask": true
+            }
+        },
+        "next": [
+            "进入每日免费奖励界面-免费奖励",
+            "[JumpBack]滑动抽卡界面-免费奖励"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7837,
+                "y": 975
+            }
+        }
+    },
+    "每日免费奖励开始": {
+        "next": [
+            "开始进入扭蛋界面-免费奖励"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6995,
+                "y": 1041
+            }
+        }
+    },
+    "滑动抽卡界面-免费奖励": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    65,
+                    514,
+                    1,
+                    1
+                ],
+                "end": [
+                    [
+                        52,
+                        186,
+                        1,
+                        1
+                    ]
+                ],
+                "duration": [
+                    2000
+                ]
+            }
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 8268,
+                "y": 1202
+            }
+        }
+    },
+    "进入每日免费奖励界面-免费奖励": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    8,
+                    56,
+                    114,
+                    658
+                ],
+                "expected": [
+                    "免费奖励"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "尝试领取每日奖励-免费奖励",
+            "每日奖励已领取-免费奖励",
+            "[JumpBack]进入每日免费奖励界面-免费奖励_第二次"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 8359,
+                "y": 852
+            }
+        }
+    },
+    "每日奖励已领取-免费奖励": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    1056,
+                    581,
+                    168,
+                    46
+                ],
+                "expected": [
+                    "领取免费奖励"
+                ]
+            }
+        },
+        "next": [
+            "返回主界面开始"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 8859,
+                "y": 802
+            }
+        }
+    },
+    "进入每日免费奖励界面-免费奖励_第二次": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    8,
+                    56,
+                    114,
+                    658
+                ],
+                "expected": [
+                    "免费奖励"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 8806,
+                "y": 1120
+            }
+        }
+    },
+    "开始进入扭蛋界面-免费奖励_第二次": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    407,
+                    643,
+                    596,
+                    71
+                ],
+                "expected": [
+                    "扭蛋"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 7764,
+                "y": 700
+            }
+        }
+    }
+}
