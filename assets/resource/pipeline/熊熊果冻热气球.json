@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796172073562,
+            "lastSyncTime": 1796785777593,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\Cookie\\assets\\resource\\pipeline\\熊熊果冻热气球.json",
             "savedViewport": {
-                "x": 317,
-                "y": 345,
-                "zoom": 0.47
+                "x": -508,
+                "y": 331,
+                "zoom": 0.61
             },
             "filename": "熊熊果冻热气球",
             "version": "v2.1.1"
@@ -19,8 +19,8 @@
     "$__mpe_external_返回主界面开始_熊熊果冻热气球": {
         "$__mpe_code": {
             "position": {
-                "x": 2251,
-                "y": 141
+                "x": 2479,
+                "y": 170
             }
         }
     },
@@ -307,8 +307,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 1689,
-                "y": -191
+                "x": 1737,
+                "y": -238
             }
         }
     },
@@ -339,6 +339,7 @@
     },
     "热气球活动结束-热气球": {
         "next": [
+            "[JumpBack]有新的探索区域提示",
             "返回主界面开始"
         ],
         "$__mpe_code": {
@@ -414,6 +415,56 @@
             "position": {
                 "x": 1224,
                 "y": -359
+            }
+        }
+    },
+    "有新的探索区域提示": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    233,
+                    76,
+                    841,
+                    619
+                ],
+                "expected": [
+                    "有新的区域"
+                ]
+            }
+        },
+        "next": [
+            "确认新的探索区域提示"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2318,
+                "y": -199
+            }
+        }
+    },
+    "确认新的探索区域提示": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    426,
+                    386,
+                    517,
+                    254
+                ],
+                "expected": [
+                    "确认"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 2633,
+                "y": -208
             }
         }
     }
