@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796344142706,
+            "lastSyncTime": 1797503346513,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\Cookie\\assets\\resource\\pipeline\\王国竞技场.json",
             "savedViewport": {
-                "x": -1689,
-                "y": 307,
-                "zoom": 0.58
+                "x": -1565,
+                "y": 249,
+                "zoom": 0.69
             },
             "filename": "王国竞技场",
             "version": "v2.1.1"
@@ -19,8 +19,8 @@
     "$__mpe_external_返回主界面开始_王国竞技场": {
         "$__mpe_code": {
             "position": {
-                "x": 4143,
-                "y": -298
+                "x": 4147,
+                "y": -459
             }
         }
     },
@@ -327,8 +327,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3192,
-                "y": -436
+                "x": 3224,
+                "y": -608
             }
         }
     },
@@ -374,6 +374,7 @@
         },
         "next": [
             "无可用竞技场次数-王国竞技场",
+            "[JumpBack]确认竞技场奖励",
             "[JumpBack]竞技场选手选择-王国竞技场",
             "[JumpBack]无可用对手-刷新-王国竞技场",
             "王国竞技场结束-王国竞技场"
@@ -402,8 +403,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 3775,
-                "y": -320
+                "x": 3632,
+                "y": -530
             }
         }
     },
@@ -600,7 +601,8 @@
         },
         "post_delay": 2000,
         "next": [
-            "战斗开始-王国竞技场"
+            "战斗开始-王国竞技场",
+            "[JumpBack]确认竞技场奖励"
         ],
         "$__mpe_code": {
             "position": {
@@ -632,5 +634,31 @@
                 "y": -373
             }
         }
+    },
+    "确认竞技场奖励": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    525,
+                    580,
+                    219,
+                    76
+                ],
+                "expected": [
+                    "点击画面"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 3570,
+                "y": -300
+            }
+        },
+        "post_delay": 2000
     }
 }

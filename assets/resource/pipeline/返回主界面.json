@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796253178093,
+            "lastSyncTime": 1797501602887,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\Cookie\\assets\\resource\\pipeline\\返回主界面.json",
             "savedViewport": {
-                "x": 561,
-                "y": 533,
-                "zoom": 0.44
+                "x": 508,
+                "y": -515,
+                "zoom": 0.69
             },
             "filename": "返回主界面",
             "version": "v2.1.1"
@@ -48,8 +48,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 76,
-                "y": -1390
+                "x": 98,
+                "y": -1518
             }
         }
     },
@@ -74,8 +74,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 623,
-                "y": -1327
+                "x": 498,
+                "y": -1485
             }
         }
     },
@@ -100,8 +100,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 929,
-                "y": -1400
+                "x": 922,
+                "y": -1481
             }
         }
     },
@@ -166,8 +166,8 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 206,
-                "y": 1598
+                "x": 257,
+                "y": 1894
             }
         }
     },
@@ -192,8 +192,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 223,
-                "y": 1039
+                "x": 167,
+                "y": 854
             }
         }
     },
@@ -243,8 +243,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 215,
-                "y": 749
+                "x": 184,
+                "y": 637
             }
         }
     },
@@ -292,8 +292,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 580,
-                "y": 725
+                "x": 536,
+                "y": 613
             }
         }
     },
@@ -317,8 +317,33 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 212,
-                "y": 462
+                "x": 171,
+                "y": 360
+            }
+        }
+    },
+    "有版本更新": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    458,
+                    318,
+                    371,
+                    78
+                ],
+                "expected": [
+                    "有新版本"
+                ]
+            }
+        },
+        "next": [
+            "确认更新"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 166,
+                "y": 1147
             }
         }
     },
@@ -396,10 +421,36 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 611,
-                "y": 462
+                "x": 582,
+                "y": 355
             }
         }
+    },
+    "确认更新": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    580,
+                    475,
+                    113,
+                    62
+                ],
+                "expected": [
+                    "更新"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 582,
+                "y": 1174
+            }
+        },
+        "post_delay": 2000
     },
     "确认领取奖励弹窗": {
         "recognition": {
@@ -444,8 +495,8 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 171,
-                "y": 1808
+                "x": 163,
+                "y": 2096
             }
         }
     },
@@ -460,6 +511,8 @@
             "[JumpBack]是否需要下载数据",
             "[JumpBack]右上角菜单是否出现",
             "[JumpBack]前往王国界面",
+            "[JumpBack]有版本更新",
+            "[JumpBack]白色叉号",
             "[JumpBack]位于游戏加载界面",
             "[JumpBack]等待游戏加载"
         ],
@@ -495,5 +548,32 @@
                 "y": -297
             }
         }
+    },
+    "白色叉号": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1147,
+                    1,
+                    131,
+                    103
+                ],
+                "template": [
+                    "白色叉号.png"
+                ],
+                "green_mask": true
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 239,
+                "y": 1497
+            }
+        },
+        "post_delay": 2000
     }
 }
