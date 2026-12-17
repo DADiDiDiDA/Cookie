@@ -2,7 +2,7 @@
     "interface_version": 2,
     "name": "Cookie",
     "description": "",
-    "version": "1.0.0",
+    "version": "1.0.4",
     "controller": [
         {
             "name": "安卓端",
