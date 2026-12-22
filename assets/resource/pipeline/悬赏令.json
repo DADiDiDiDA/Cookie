@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1797035794053,
+            "lastSyncTime": 1797851236559,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\Cookie\\assets\\resource\\pipeline\\悬赏令.json",
             "savedViewport": {
-                "x": -2451,
-                "y": -30,
-                "zoom": 0.92
+                "x": -1581,
+                "y": -38,
+                "zoom": 0.7
             },
             "filename": "悬赏令",
             "version": "v2.1.1"
@@ -490,7 +490,9 @@
                 ],
                 "expected": [
                     "悬赏",
-                    "悬 赏"
+                    "悬 赏",
+                    "今日",
+                    "悬賞"
                 ]
             }
         },
@@ -523,7 +525,8 @@
                 "expected": [
                     "悬赏",
                     "悬 赏",
-                    "今日"
+                    "今日",
+                    "悬賞"
                 ]
             }
         },
