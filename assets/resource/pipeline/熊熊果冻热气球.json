@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796785777593,
+            "lastSyncTime": 1797908260964,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\Cookie\\assets\\resource\\pipeline\\熊熊果冻热气球.json",
             "savedViewport": {
-                "x": -508,
-                "y": 331,
-                "zoom": 0.61
+                "x": 104,
+                "y": 332,
+                "zoom": 0.66
             },
             "filename": "熊熊果冻热气球",
             "version": "v2.1.1"
@@ -50,8 +50,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -610,
-                "y": -87
+                "x": -885,
+                "y": -165
             }
         }
     },
@@ -78,8 +78,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": -296,
-                "y": -340
+                "x": -454,
+                "y": -505
             }
         }
     },
@@ -111,8 +111,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 81,
-                "y": -17
+                "x": -27,
+                "y": -104
             }
         }
     },
@@ -225,8 +225,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 426,
-                "y": 120
+                "x": 403,
+                "y": 103
             }
         }
     },
@@ -250,8 +250,33 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -272,
-                "y": -16
+                "x": -446,
+                "y": -43
+            }
+        }
+    },
+    "有新的探索区域提示": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    233,
+                    76,
+                    841,
+                    619
+                ],
+                "expected": [
+                    "有新的区域"
+                ]
+            }
+        },
+        "next": [
+            "确认新的探索区域提示"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2318,
+                "y": -199
             }
         }
     },
@@ -355,8 +380,34 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -953,
-                "y": -31
+                "x": -1235,
+                "y": -91
+            }
+        }
+    },
+    "确认新的探索区域提示": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    426,
+                    386,
+                    517,
+                    254
+                ],
+                "expected": [
+                    "确认"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 2633,
+                "y": -208
             }
         }
     },
@@ -381,7 +432,8 @@
         "post_delay": 2000,
         "next": [
             "[JumpBack]自动选择出发角色-热气球_第二次",
-            "热气球探险开始-热气球"
+            "热气球探险开始-热气球",
+            "[JumpBack]探险完成-热气球_第二次"
         ],
         "$__mpe_code": {
             "position": {
@@ -417,56 +469,5 @@
                 "y": -359
             }
         }
-    },
-    "有新的探索区域提示": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    233,
-                    76,
-                    841,
-                    619
-                ],
-                "expected": [
-                    "有新的区域"
-                ]
-            }
-        },
-        "next": [
-            "确认新的探索区域提示"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 2318,
-                "y": -199
-            }
-        }
-    },
-    "确认新的探索区域提示": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    426,
-                    386,
-                    517,
-                    254
-                ],
-                "expected": [
-                    "确认"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "$__mpe_code": {
-            "position": {
-                "x": 2633,
-                "y": -208
-            }
-        },
-        "post_delay": 2000
     }
 }
