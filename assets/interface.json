@@ -1,11 +1,14 @@
 {
     "interface_version": 2,
     "name": "Cookie",
-    "description": "",
+    "description": "《冲呀！饼干人：王国》自动化脚本：基于 MaaFramework，覆盖王国日常、竞技场与通行证奖励",
+    "welcome": "欢迎使用《冲呀！饼干人：王国》自动化脚本！运行前请先在选项中确认「启动游戏选项」与「悬赏令类型」，并确保游戏已登录到主界面。",
     "version": "1.0.7",
     "controller": [
         {
             "name": "安卓端",
+            "label": "安卓端（ADB）",
+            "description": "通过 ADB 连接安卓模拟器或真机，推荐 MuMu 模拟器（分辨率 1920 × 1080）",
             "type": "Adb",
             "display_short_side": 720
         }
@@ -22,7 +25,7 @@
         {
             "name": "启动游戏",
             "entry": "启动游戏开始",
-            "description": "启动或唤醒游戏，并处理各类弹窗进入游戏主界面。",
+            "description": "启动或唤醒游戏，处理各类弹窗并进入游戏主界面",
             "default_check": true,
             "option": [
                 "启动游戏选项"
@@ -31,37 +34,37 @@
         {
             "name": "王国竞技场",
             "entry": "王国竞技场开始",
-            "description": "自动进入大事记-王国竞技场进行挑战并领取奖励。",
+            "description": "进入「大事记 - 王国竞技场」完成挑战并领取奖励",
             "default_check": true
         },
         {
             "name": "王国生产",
             "entry": "王国生产开始",
-            "description": "进入饼干活动及王国生产总览，使用一次填满功能。",
+            "description": "进入饼干活动与王国生产总览，使用一次「填满」功能",
             "default_check": true
         },
         {
             "name": "熊熊果冻列车",
             "entry": "熊熊果冻列车开始",
-            "description": "处理果冻列车的全部交货及收获奖励。",
+            "description": "完成果冻列车的全部交货，并领取收获奖励",
             "default_check": true
         },
         {
             "name": "熊熊果冻热气球",
             "entry": "熊熊果冻热气球开始",
-            "description": "进行果冻热气球的探险派遣并自动选择角色。",
+            "description": "派遣果冻热气球探险，并自动选择角色",
             "default_check": true
         },
         {
             "name": "许愿树",
             "entry": "许愿树开始",
-            "description": "自动交付许愿树所需道具，并领取进度宝箱奖励。",
+            "description": "交付许愿树所需道具，并领取进度宝箱奖励",
             "default_check": true
         },
         {
             "name": "悬赏令",
             "entry": "悬赏令开始",
-            "description": "自动寻找并扫荡指定类型的悬赏令。",
+            "description": "寻找并扫荡指定类型的悬赏令",
             "default_check": true,
             "option": [
                 "悬赏令类型"
@@ -70,28 +73,32 @@
         {
             "name": "邮箱奖励",
             "entry": "邮箱奖励开始",
-            "description": "进入邮箱一键领取所有未领取的奖励。",
+            "description": "进入邮箱一键领取所有未领取的奖励",
             "default_check": true
         },
         {
             "name": "每日免费奖励",
             "entry": "每日免费奖励开始",
-            "description": "领取每日刷新的扭蛋里的免费奖励",
+            "description": "领取每日刷新的扭蛋免费奖励",
             "default_check": true
         },
         {
             "name": "王国通行证",
             "entry": "王国通行证开始",
-            "description": "领取赛季通行证中的任务奖励及等级奖励。",
+            "description": "领取赛季通行证的任务奖励与等级奖励",
             "default_check": true
         }
     ],
     "option": {
         "启动游戏选项": {
             "type": "select",
+            "label": "启动游戏",
+            "description": "选择「启动游戏」任务是否由脚本启动游戏",
             "cases": [
                 {
                     "name": "需要启动游戏",
+                    "label": "需要启动游戏",
+                    "description": "由脚本启动游戏并进入主界面",
                     "pipeline_override": {
                         "启动游戏开始": {
                             "next": ["需要启动游戏"]
@@ -100,6 +107,8 @@
                 },
                 {
                     "name": "不需要启动游戏",
+                    "label": "不需要启动游戏",
+                    "description": "游戏已在后台运行，直接从当前界面开始",
                     "pipeline_override": {
                         "启动游戏开始": {
                             "next": ["不需要启动游戏"]
@@ -110,9 +119,13 @@
         },
         "悬赏令类型": {
             "type": "select",
+            "label": "悬赏令类型",
+            "description": "选择「悬赏令」任务要寻找并扫荡的悬赏令种类",
             "cases": [
                 {
                     "name": "技能粉末",
+                    "label": "技能粉末",
+                    "description": "悬赏令类型：技能粉末",
                     "pipeline_override": {
                         "选择进入什么类型悬赏令-悬赏令": {
                             "next": ["可获得技能粉末-悬赏令", "[JumpBack]滑动悬赏令界面-悬赏令"]
@@ -121,6 +134,8 @@
                 },
                 {
                     "name": "砂糖结晶",
+                    "label": "砂糖结晶",
+                    "description": "悬赏令类型：砂糖结晶",
                     "pipeline_override": {
                         "选择进入什么类型悬赏令-悬赏令": {
                             "next": ["可获得砂糖结晶-悬赏令", "[JumpBack]滑动悬赏令界面-悬赏令"]
@@ -129,6 +144,8 @@
                 },
                 {
                     "name": "经验星星糖",
+                    "label": "经验星星糖",
+                    "description": "悬赏令类型：经验星星糖",
                     "pipeline_override": {
                         "选择进入什么类型悬赏令-悬赏令": {
                             "next": ["可获得经验星星糖-悬赏令", "[JumpBack]滑动悬赏令界面-悬赏令"]
@@ -137,6 +154,8 @@
                 },
                 {
                     "name": "钱币",
+                    "label": "钱币",
+                    "description": "悬赏令类型：钱币",
                     "pipeline_override": {
                         "选择进入什么类型悬赏令-悬赏令": {
                             "next": ["可获得钱币-悬赏令", "[JumpBack]滑动悬赏令界面-悬赏令"]
@@ -145,6 +164,8 @@
                 },
                 {
                     "name": "混沌的蛋糕碎块",
+                    "label": "混沌的蛋糕碎块",
+                    "description": "悬赏令类型：混沌的蛋糕碎块",
                     "pipeline_override": {
                         "选择进入什么类型悬赏令-悬赏令": {
                             "next": ["可获得混沌的蛋糕碎块-悬赏令", "[JumpBack]滑动悬赏令界面-悬赏令"]
